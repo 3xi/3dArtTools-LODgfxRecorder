@@ -1,8 +1,10 @@
+
 # 3dArtTools LODgfxRecorder
+# Author Sebastian Beindorf ([@3xi](https://github.com/3xi))
+# Blender Addon
 
-**Author:** Sebastian Beindorf ([@3xi](https://github.com/3xi))
 
-LODgfxRecorder creates horizontal billboard texture strips from radial views
+**LODgfxRecorder** creates horizontal billboard texture strips from radial views
 of a selected mesh in Blender.
 
 The default output is eight `256 × 256` px views arranged in a
@@ -179,17 +181,12 @@ RGB values follow the render premultiplication convention.
 - The PNG and EXR files are source textures for further shader preparation.
   Channel layout, normal conventions and target format must match the game shader.
 
-  
 
 ## License
 
 GPL-3.0-or-later
 
 
-
-# 3dArtTools LODgfxRecorder
-# Author Sebastian Beindorf ([@3xi](https://github.com/3xi))
-# Blender Addon
 
 **LODgfxRecorder** erstellt aus einem ausgewählten Mesh horizontal angeordnete
 Billboard-Texturstreifen. Das Add-on erfasst das Modell aus mehreren radialen
@@ -381,4 +378,3 @@ unassoziierter Daten können die Werte durch Alpha geteilt werden.
 
 ## Lizenz
 GPL-3.0-or-later
-
