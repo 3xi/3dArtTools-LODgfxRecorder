@@ -1,6 +1,6 @@
 bl_info = {
     "name": "3dArtTools LODgfxRecorder",
-    "author": "3dArtTools",
+    "author": "3dArtTools Sebastian Beindorf",
     "version": (1, 0, 0),
     "blender": (5, 2, 0),
     "location": "View3D > Sidebar > 3dArtTools > LODgfxRecorder",
