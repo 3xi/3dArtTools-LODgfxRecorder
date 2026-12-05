@@ -179,36 +179,7 @@ RGB values follow the render premultiplication convention.
 - The PNG and EXR files are source textures for further shader preparation.
   Channel layout, normal conventions and target format must match the game shader.
 
-## Build
-
-Run this command from the Blender project root:
-
-```powershell
-python build_all.py --clean
-```
-
-The package is written to
-`dist\3dArtTools_LODgfxRecorder-0.2.0.zip`.
-
-## Tests
-
-Integration test:
-
-```powershell
-blender --background --factory-startup --python-exit-code 1 --python "3dArtTools LODgfxRecorder\tests\test_lodgfxrecorder.py"
-```
-
-Color and value test:
-
-```powershell
-blender --background --factory-startup --python-exit-code 1 --python "3dArtTools LODgfxRecorder\tests\test_lodgfxrecorder_colors.py"
-```
-
-Variant test:
-
-```powershell
-blender --background --factory-startup --python-exit-code 1 --python "3dArtTools LODgfxRecorder\tests\test_lodgfxrecorder_variants.py"
-```
+  
 
 ## License
 
