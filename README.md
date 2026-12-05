@@ -1,4 +1,3 @@
-
 # 3dArtTools LODgfxRecorder Blender Addon
 
 **LODgfxRecorder** creates horizontal billboard texture strips from radial views
