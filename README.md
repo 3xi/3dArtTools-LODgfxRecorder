@@ -1,6 +1,6 @@
 
 # 3dArtTools LODgfxRecorder Blender Addon
-Author Sebastian Beindorf
+### Author Sebastian Beindorf
 
 Blender Addon download
 https://drive.google.com/file/d/1dIMsi7AKSPoVnW9oIHxAXiSTda_DWEb0/view?usp=drive_link
