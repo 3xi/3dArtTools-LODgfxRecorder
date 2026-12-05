@@ -2,6 +2,8 @@
 # 3dArtTools LODgfxRecorder Blender Addon
 ### Author Sebastian Beindorf
 
+<img width="2420" height="1300" alt="LODgfxRecorder_ShaderMaps" src="https://github.com/user-attachments/assets/7482dc37-3c0f-43ba-a29a-1aff2d1838ad" />
+
 Blender Addon download
 https://drive.google.com/file/d/1dIMsi7AKSPoVnW9oIHxAXiSTda_DWEb0/view?usp=drive_link
 
